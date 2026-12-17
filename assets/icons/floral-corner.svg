@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" fill="none">
+  <defs>
+    <radialGradient id="ivoryPetal" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="62%" stop-color="#F3E2CC" />
+      <stop offset="100%" stop-color="#C89F68" />
+    </radialGradient>
+    <radialGradient id="terracottaBud" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#E7A796" />
+      <stop offset="60%" stop-color="#BA654E" />
+      <stop offset="100%" stop-color="#7B3624" />
+    </radialGradient>
+    <linearGradient id="oliveLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9CB082" />
+      <stop offset="100%" stop-color="#536343" />
+    </linearGradient>
+    <linearGradient id="goldLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5DA93" />
+      <stop offset="100%" stop-color="#9B7333" />
+    </linearGradient>
+  </defs>
+
+  <!-- Delicate Botanical Stems -->
+  <path d="M18 196C48 166 86 142 132 118" stroke="#9CB082" stroke-width="1.8" stroke-linecap="round" opacity="0.72" />
+  <path d="M24 188C28 134 38 86 64 42" stroke="#9CB082" stroke-width="1.6" stroke-linecap="round" opacity="0.68" />
+  <path d="M36 196C94 196 154 192 212 180" stroke="#C99D52" stroke-width="1.5" stroke-linecap="round" opacity="0.65" />
+
+  <!-- Layered Olive & Antique Gold Foliage -->
+  <path d="M46 116C22 96 16 70 32 56C50 72 56 96 46 116Z" fill="url(#oliveLeaf)" opacity="0.9" />
+  <path d="M58 84C42 60 44 34 62 24C74 44 72 68 58 84Z" fill="url(#goldLeaf)" opacity="0.78" />
+  <path d="M76 112C70 86 80 62 100 54C108 76 98 98 76 112Z" fill="url(#oliveLeaf)" opacity="0.88" />
+  <path d="M112 138C136 124 162 126 178 142C154 156 128 152 112 138Z" fill="url(#goldLeaf)" opacity="0.76" />
+  <path d="M148 176C174 164 202 168 220 184C194 196 168 190 148 176Z" fill="url(#oliveLeaf)" opacity="0.88" />
+  <path d="M104 188C124 176 146 178 162 192C140 204 118 200 104 188Z" fill="url(#oliveLeaf)" opacity="0.82" />
+
+  <!-- Luminous Champagne-Ivory Garden Rose -->
+  <g transform="translate(64 156)">
+    <path d="M0 -34C18 -34 32 -20 32 0C32 18 18 32 0 32C-18 32 -32 18 -32 0C-32 -20 -18 -34 0 -34Z" fill="url(#ivoryPetal)" stroke="#F5DA93" stroke-width="0.9" />
+    <path d="M-24 -8C-18 -24 6 -28 20 -16C28 -4 24 18 6 24C-12 28 -28 12 -24 -8Z" fill="#FFF9F0" stroke="#DFBD86" stroke-width="0.85" />
+    <path d="M-16 -6C-12 -18 4 -20 14 -10C20 -2 16 12 4 16C-8 20 -18 8 -16 -6Z" fill="#F2DFC5" stroke="#C99D52" stroke-width="0.8" />
+    <path d="M-9 -3C-6 -11 4 -12 9 -5C13 1 9 9 2 11C-5 12 -11 4 -9 -3Z" fill="#DFBE90" stroke="#9B7333" stroke-width="0.75" />
+    <circle cx="0" cy="0" r="4.5" fill="#9B7333" />
+  </g>
+
+  <!-- Secondary Ivory-Gold Rose -->
+  <g transform="translate(122 174)">
+    <path d="M0 -24C14 -24 24 -14 24 0C24 14 14 24 0 24C-14 24 -24 14 -24 0C-24 -14 -14 -24 0 -24Z" fill="url(#ivoryPetal)" stroke="#F5DA93" stroke-width="0.85" />
+    <path d="M-16 -4C-12 -16 4 -18 14 -10C18 -2 14 12 2 16C-10 18 -18 8 -16 -4Z" fill="#FFF8EE" stroke="#DFBD86" stroke-width="0.8" />
+    <path d="M-8 -2C-5 -9 3 -10 7 -4C10 1 7 7 1 8C-4 9 -9 3 -8 -2Z" fill="#DFC094" />
+    <circle cx="0" cy="0" r="3.5" fill="#9B7333" />
+  </g>
+
+  <!-- Upper Blossom -->
+  <g transform="translate(46 94)">
+    <path d="M0 -20C12 -20 20 -12 20 0C20 12 12 20 0 20C-12 20 -20 12 -20 0C-20 -12 -12 -20 0 -20Z" fill="url(#ivoryPetal)" stroke="#F5DA93" stroke-width="0.85" />
+    <path d="M-13 -3C-9 -13 4 -14 11 -7C15 -1 11 10 2 13C-7 14 -15 6 -13 -3Z" fill="#FFF7EB" stroke="#DFBD86" stroke-width="0.75" />
+    <circle cx="0" cy="0" r="4.5" fill="#C99D52" />
+  </g>
+
+  <!-- Terracotta Wax-Matched Accent Buds -->
+  <g transform="translate(102 124)">
+    <ellipse cx="0" cy="0" rx="11" ry="13" transform="rotate(-18)" fill="url(#terracottaBud)" stroke="#F5DA93" stroke-opacity="0.55" stroke-width="0.8" />
+    <path d="M-6 4C-2 -4 4 -6 8 -2" stroke="#FCE7DC" stroke-width="1" stroke-linecap="round" opacity="0.78" />
+  </g>
+  <g transform="translate(174 166)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="10.5" transform="rotate(24)" fill="url(#terracottaBud)" stroke="#F5DA93" stroke-opacity="0.5" stroke-width="0.8" />
+  </g>
+  <g transform="translate(66 56)">
+    <ellipse cx="0" cy="0" rx="7.5" ry="9.5" transform="rotate(-10)" fill="url(#terracottaBud)" stroke="#F5DA93" stroke-opacity="0.5" stroke-width="0.8" />
+  </g>
+
+  <!-- Golden Pearls & Buds -->
+  <circle cx="138" cy="126" r="4" fill="#FFF8EE" stroke="#C99D52" stroke-width="0.9" />
+  <circle cx="152" cy="140" r="3" fill="#F5DA93" />
+  <circle cx="196" cy="176" r="3.5" fill="#FFF8EE" stroke="#C99D52" stroke-width="0.9" />
+  <circle cx="82" cy="76" r="3.2" fill="#F5DA93" />
+</svg>

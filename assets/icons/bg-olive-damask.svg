@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+  <!-- Subtle diamond Chantilly lace lattice -->
+  <path d="M80 0L160 80L80 160L0 80Z" stroke="#E7DCC4" stroke-opacity="0.11" stroke-width="0.9" />
+  <path d="M0 0L160 160M160 0L0 160" stroke="#E7DCC4" stroke-opacity="0.06" stroke-width="0.7" />
+  <circle cx="80" cy="80" r="26" stroke="#E7DCC4" stroke-opacity="0.09" stroke-width="0.8" stroke-dasharray="3 4" />
+
+  <!-- Center botanical quatrefoil rosette (warm champagne beige filigree) -->
+  <path d="M80 56C85 65 85 73 80 80C75 73 75 65 80 56Z" fill="#E7DCC4" fill-opacity="0.07" stroke="#E7DCC4" stroke-opacity="0.14" stroke-width="0.8" />
+  <path d="M80 104C85 95 85 87 80 80C75 87 75 95 80 104Z" fill="#E7DCC4" fill-opacity="0.07" stroke="#E7DCC4" stroke-opacity="0.14" stroke-width="0.8" />
+  <path d="M56 80C65 75 73 75 80 80C73 85 65 85 56 80Z" fill="#E7DCC4" fill-opacity="0.07" stroke="#E7DCC4" stroke-opacity="0.14" stroke-width="0.8" />
+  <path d="M104 80C95 75 87 75 80 80C87 85 95 85 104 80Z" fill="#E7DCC4" fill-opacity="0.07" stroke="#E7DCC4" stroke-opacity="0.14" stroke-width="0.8" />
+
+  <!-- Diagonal olive-leaf sprigs -->
+  <path d="M62 62C69 63 75 69 76 76C69 75 63 69 62 62Z" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.75" />
+  <path d="M98 62C91 63 85 69 84 76C91 75 97 69 98 62Z" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.75" />
+  <path d="M62 98C69 97 75 91 76 84C69 85 63 91 62 98Z" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.75" />
+  <path d="M98 98C91 97 85 91 84 84C91 85 97 91 98 98Z" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.75" />
+
+  <!-- Seam-centered corner rosettes (tile seamlessly across 0/160 boundaries) -->
+  <circle cx="0" cy="0" r="10" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.8" />
+  <circle cx="160" cy="0" r="10" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.8" />
+  <circle cx="0" cy="160" r="10" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.8" />
+  <circle cx="160" cy="160" r="10" stroke="#E7DCC4" stroke-opacity="0.12" stroke-width="0.8" />
+
+  <circle cx="80" cy="0" r="3" fill="#E7DCC4" fill-opacity="0.11" />
+  <circle cx="80" cy="160" r="3" fill="#E7DCC4" fill-opacity="0.11" />
+  <circle cx="0" cy="80" r="3" fill="#E7DCC4" fill-opacity="0.11" />
+  <circle cx="160" cy="80" r="3" fill="#E7DCC4" fill-opacity="0.11" />
+  <circle cx="80" cy="80" r="2.8" fill="#E7DCC4" fill-opacity="0.18" />
+</svg>
