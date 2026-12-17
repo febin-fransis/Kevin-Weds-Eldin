@@ -1,0 +1,389 @@
+/* ==========================================================================
+   Scroll-Driven Church Background + Aligned Doors Behind Black Scrim
+   ========================================================================== */
+
+.ambient-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 15;
+}
+
+.church-portal {
+  position: relative;
+  z-index: 20;
+  height: 185vh;
+  background: #120f0d;
+}
+
+.church-portal__sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Layer 0 (z-index: 0): Atmospheric Ambient Stone Cathedral Fill on Wide Desktops */
+.church-bg-ambient {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  object-fit: cover;
+  object-position: center 44%;
+  filter: blur(22px) brightness(0.55) saturate(0.85);
+  transform: scale(calc(1.06 + (var(--bg-scale, 1) - 1) * 0.25));
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Layer 1 (z-index: 1): Exact 682x1024 Portrait Cathedral + Aligned Doors Stage
+   Preserves the cathedral's true 2:3 proportions so the Rose Window, Gothic doorway,
+   and stone stairs stay framed cleanly on both desktop and mobile while zooming directly
+   into the glowing arched double doors behind the black semi-transparent cover. */
+.church-bg-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(66.67vh, min(100vw, 84vh));
+  aspect-ratio: 682 / 1024;
+  z-index: 1;
+  transform-origin: 50.1% 61.5%;
+  transform: translate(-50%, -48%) scale(var(--bg-scale, 1));
+  will-change: transform;
+}
+
+@media (min-aspect-ratio: 1 / 1) {
+  .church-bg-stage {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  }
+}
+
+.church-bg-stage__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  user-select: none;
+}
+
+/* Gothic Cathedral Portico Doorway (44.1%..56.1% X, 56.1%..66.5% Y of 682x1024 image) */
+.church-doorway {
+  position: absolute;
+  left: 44.1%;
+  top: 56.1%;
+  width: 12%;
+  height: 10.4%;
+  perspective: 900px;
+  border-top-left-radius: 14% 10%;
+  border-top-right-radius: 14% 10%;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.church-sanctuary {
+  position: absolute;
+  inset: 0;
+  border-top-left-radius: 14% 10%;
+  border-top-right-radius: 14% 10%;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 80% 70% at 50% 45%,
+    rgba(255, 244, 214, calc(0.4 * var(--door-progress, 0))) 0%,
+    rgba(232, 178, 90, calc(0.18 * var(--door-progress, 0))) 55%,
+    transparent 90%
+  );
+}
+
+.church-doors {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  border-top-left-radius: 14% 10%;
+  border-top-right-radius: 14% 10%;
+  overflow: hidden;
+  transform-style: preserve-3d;
+}
+
+.church-door {
+  position: relative;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  backface-visibility: hidden;
+  will-change: transform;
+}
+
+.church-door__carving {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.church-door--left {
+  border-top-left-radius: 24% 10%;
+  border-right: 1px solid rgba(245, 214, 144, 0.45);
+  transform-origin: left center;
+  transform: rotateY(calc(var(--door-angle, 0) * -1deg));
+}
+
+.church-door--right {
+  border-top-right-radius: 24% 10%;
+  border-left: 1px solid rgba(245, 214, 144, 0.45);
+  transform-origin: right center;
+  transform: rotateY(calc(var(--door-angle, 0) * 1deg));
+}
+
+/* Wax Seal Centered Across the Aligned Church Doors (behind the black scrim) */
+.church-seal {
+  position: absolute;
+  left: 50%;
+  top: 54%;
+  width: 34%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%) scale(var(--seal-scale, 1));
+  z-index: 6;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  opacity: var(--seal-opacity, 1);
+}
+
+.church-seal__half {
+  position: absolute;
+  inset: 0;
+  transition: transform 220ms ease-out;
+}
+
+.church-seal__half--left {
+  clip-path: polygon(0 0, 50% 0, 45% 28%, 55% 44%, 46% 62%, 54% 80%, 49% 100%, 0 100%);
+  transform: translateX(calc(var(--seal-split, 0) * -65%)) rotate(calc(var(--seal-split, 0) * -18deg));
+}
+
+.church-seal__half--right {
+  clip-path: polygon(50% 0, 100% 0, 100% 100%, 49% 100%, 54% 80%, 46% 62%, 55% 44%, 45% 28%);
+  transform: translateX(calc(var(--seal-split, 0) * 65%)) rotate(calc(var(--seal-split, 0) * 18deg));
+}
+
+.church-seal__crack {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  opacity: var(--crack-opacity, 0);
+  filter: drop-shadow(0 0 4px rgba(255, 224, 140, 0.95));
+}
+
+.church-seal__text {
+  position: relative;
+  z-index: 3;
+  font-family: var(--font-display);
+  font-size: clamp(0.28rem, 0.72vw, 0.56rem);
+  font-weight: 600;
+  color: #fae6cc;
+  text-shadow: 0 1px 2px rgba(32, 12, 6, 0.9);
+}
+
+/* Layer 2 (z-index: 2): Black Semi-Transparent Screen IN FRONT OF Church & Doors */
+.church-scrim-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 68% 68% at 50% 56%,
+    rgba(10, 9, 8, calc(0.62 * var(--scrim-alpha, 1))) 0%,
+    rgba(8, 7, 6, calc(0.84 * var(--scrim-alpha, 1))) 100%
+  );
+}
+
+/* Layer 3 (z-index: 3): Subtle Ambient Motes & Sanctuary Glow */
+.church-fx-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Layer 4 (z-index: 5): Editorial HUD in front of the black semi-transparent screen */
+.church-portal__hud {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(18px, 4vh, 42px) 16px clamp(26px, 5.5vh, 48px);
+  pointer-events: none;
+}
+
+.church-portal__intro {
+  text-align: center;
+  color: #fdf8f0;
+  opacity: var(--hud-opacity, 1);
+  transform: translateY(calc((1 - var(--hud-opacity, 1)) * -16px));
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.75);
+}
+
+.church-portal__eyebrow {
+  font-family: var(--font-serif);
+  font-size: clamp(0.74rem, 1.4vw, 0.9rem);
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #e7dcc4;
+}
+
+.church-portal__names {
+  margin-top: 4px;
+  font-family: var(--font-script);
+  font-size: clamp(2.8rem, 6.8vw, 4.4rem);
+  line-height: 1.05;
+  color: #fffaf2;
+}
+
+.church-portal__sub {
+  margin-top: 4px;
+  font-family: var(--font-serif);
+  font-size: clamp(0.88rem, 1.7vw, 1.08rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 244, 230, 0.92);
+}
+
+.church-portal__controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  pointer-events: auto;
+  opacity: var(--controls-opacity, 1);
+}
+
+.church-portal__scroll-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e7dcc4;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
+  animation: bounceHint 2s ease-in-out infinite;
+}
+
+@keyframes bounceHint {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+.church-portal__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.church-portal__enter-btn {
+  padding: 10px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(231, 220, 196, 0.72);
+  background: linear-gradient(135deg, #687a45 0%, #3b4826 100%);
+  color: #f8f3e8;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: filter 180ms ease, transform 180ms ease;
+}
+
+.church-portal__enter-btn:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.church-portal__skip {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(231, 220, 196, 0.5);
+  background: rgba(24, 30, 14, 0.68);
+  backdrop-filter: blur(8px);
+  color: #f8f3e8;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.church-portal__skip:hover {
+  background: rgba(43, 53, 27, 0.9);
+  border-color: #e7dcc4;
+}
+
+/* Progress hairline at bottom of sticky portal */
+.church-portal__progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.16);
+  z-index: 7;
+}
+
+.church-portal__progress-fill {
+  height: 100%;
+  width: calc(var(--portal-progress, 0) * 100%);
+  background: linear-gradient(90deg, #e7dcc4, #687a45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .church-portal {
+    height: auto;
+  }
+
+  .church-portal__sticky {
+    position: relative;
+    height: 76vh;
+    min-height: 440px;
+  }
+
+  .church-door--left {
+    transform: rotateY(-108deg);
+  }
+
+  .church-door--right {
+    transform: rotateY(108deg);
+  }
+
+  .church-seal {
+    opacity: 0;
+  }
+}

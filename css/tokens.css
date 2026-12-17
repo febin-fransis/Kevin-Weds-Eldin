@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Design Tokens — Dominant Olive Green & Warm Beige Wedding Theme
+   ========================================================================== */
+
+:root {
+  /* Dominant Olive Green & Warm Beige Surfaces */
+  --bg-page: #3b4826;
+  --bg-olive-deep: #2b351b;
+  --bg-olive-rich: #46552d;
+  --bg-surface: #f5efe2;
+  --bg-card: rgba(246, 240, 226, 0.97);
+  --bg-card-warm: #ebe1ca;
+  --bg-count-box: #3f4d28;
+
+  /* Borders */
+  --border-soft: rgba(196, 180, 145, 0.42);
+  --border-accent: rgba(108, 125, 70, 0.45);
+  --border-beige: rgba(226, 214, 188, 0.45);
+
+  /* Dominant Olive & Warm Beige Accents */
+  --olive-deep: #2c361b;
+  --olive: #4c5c31;
+  --olive-mid: #687a45;
+  --olive-sage: #8e9f66;
+  --beige-light: #f8f3e8;
+  --beige: #e7dcc4;
+  --beige-deep: #ccb992;
+  --env-gold-bright: #e7dcc4;
+
+  /* Ink */
+  --ink: #2a3319;
+  --ink-soft: #4c5834;
+  --ink-muted: #6c7752;
+  --ink-on-olive: #f6f0e3;
+  --ink-on-olive-soft: #dfd4bc;
+
+  /* Typography */
+  --font-script: "Great Vibes", cursive;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Lato", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii & Shadows */
+  --radius-card: 18px;
+  --radius-pill: 999px;
+  --shadow-card: 0 16px 38px rgba(20, 26, 11, 0.28);
+  --shadow-polaroid: 0 14px 30px rgba(24, 30, 13, 0.24);
+  --shadow-pill: 0 6px 18px rgba(32, 41, 18, 0.3);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
