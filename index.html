@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kevin &amp; Eldin — Wedding Invitation | 25 January 2027</title>
+  <meta
+    name="description"
+    content="You are warmly invited to the wedding celebration of Kevin &amp; Eldin on Monday, 25 January 2027 at 11:30 AM at St. Johns Puthenpally, Chingavanam, Kottayam, Kerala."
+  />
+
+  <!-- Canonical & Social Share Metadata -->
+  <link rel="canonical" href="https://febin-fransis.github.io/kevin-eldin/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kevin &amp; Eldin — Wedding Invitation | 25 January 2027" />
+  <meta
+    property="og:description"
+    content="Two hearts, one beautiful journey. Join Kevin &amp; Eldin on Monday, 25 January 2027 at 11:30 AM at St. Johns Puthenpally, Chingavanam."
+  />
+  <meta property="og:url" content="https://febin-fransis.github.io/kevin-eldin/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kevin &amp; Eldin — Wedding Invitation | 25 January 2027" />
+  <meta
+    name="twitter:description"
+    content="Join Kevin &amp; Eldin on 25 January 2027 at 11:30 AM at St. Johns Puthenpally, Chingavanam, Kottayam, Kerala."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg?v=olive2" />
+
+  <style>
+    html.is-preloading,
+    html.is-preloading body {
+      overflow: hidden;
+    }
+
+    .music-preloader {
+      display: none;
+    }
+
+    html.is-preloading .music-preloader,
+    .music-preloader.is-leaving {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at 50% 40%, #3b4826 0%, #242d16 55%, #120f0d 100%);
+      color: #f8f3e8;
+      opacity: 1;
+      transition: opacity 450ms cubic-bezier(0.22, 1, 0.36, 1), visibility 450ms;
+    }
+
+    .music-preloader.is-leaving {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .music-preloader[hidden] {
+      display: none;
+    }
+  </style>
+
+  <script>
+    document.documentElement.classList.add("js-enabled", "is-preloading");
+  </script>
+
+  <!-- Google Fonts matching https://febin-fransis.github.io/kevin-eldin/ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/tokens.css?v=olive11" />
+  <link rel="stylesheet" href="./css/base.css?v=olive11" />
+  <link rel="stylesheet" href="./css/church-portal.css?v=olive11" />
+  <link rel="stylesheet" href="./css/layout.css?v=olive11" />
+  <link rel="stylesheet" href="./css/components.css?v=olive20" />
+</head>
+<body>
+  <!-- Preloader Overlay: Preloads Wedding Music Before Revealing the Page -->
+  <div
+    id="pagePreloader"
+    class="music-preloader"
+    role="status"
+    aria-live="polite"
+    aria-label="Loading wedding music and invitation"
+  >
+    <div class="music-preloader__card">
+      <p class="music-preloader__names">
+        <span data-bind="partnerOneName">Kevin</span> &amp; <span data-bind="partnerTwoName">Eldin</span>
+      </p>
+      <p id="preloaderStatus" class="music-preloader__status">Click below to begin</p>
+      <div
+        id="preloaderProgressBar"
+        class="music-preloader__bar"
+        role="progressbar"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+      >
+        <div id="preloaderProgressFill" class="music-preloader__bar-fill"></div>
+      </div>
+      <p id="preloaderPercent" class="music-preloader__percent">0%</p>
+      <button type="button" id="preloaderStartBtn" class="music-preloader__start-btn">
+        Click to Start
+      </button>
+      <button type="button" id="preloaderSkipBtn" class="music-preloader__skip" hidden>
+        Enter Without Waiting
+      </button>
+    </div>
+  </div>
+
+  <button
+    type="button"
+    id="musicToggle"
+    class="music-pill"
+    aria-label="Turn background music on"
+    aria-pressed="false"
+  >
+    <svg class="music-pill__note" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M9 17V6.5L19 4.5V15"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <circle cx="6.5" cy="17" r="2.5" stroke="currentColor" stroke-width="1.8" />
+      <circle cx="16.5" cy="15" r="2.5" stroke="currentColor" stroke-width="1.8" />
+    </svg>
+    <span class="music-pill__eq" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+
+  <audio
+    id="weddingMusicAudio"
+    src="./assets/audio/wedding-music.mp3?v=1"
+    loop
+    preload="auto"
+    aria-hidden="true"
+  ></audio>
+  <script src="./js/music.js?v=olive21"></script>
+
+  <a class="skip-link" href="#invitation">Skip to wedding invitation</a>
+
+  <!-- Real-Time Ambient Golden Dust Canvas -->
+  <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- =====================================================================
+       00 · SCROLL-DRIVEN CHURCH ENTRANCE (Zoom + Wax Seal + Opening Doors)
+       ===================================================================== -->
+  <section
+    id="church-portal"
+    class="church-portal"
+    aria-label="St. Johns Puthenpally Church Entrance"
+  >
+    <div id="church-portal-sticky" class="church-portal__sticky">
+      <!-- Layer 1: Atmospheric Ambient Backdrop + Exact 2:3 Cathedral Stage (Behind Black Screen) -->
+      <img
+        src="./assets/images/st-johns-church.jpg?v=gothic2"
+        alt=""
+        class="church-bg-ambient"
+        aria-hidden="true"
+        decoding="async"
+      />
+      <div class="church-bg-stage" aria-hidden="true">
+        <img
+          src="./assets/images/st-johns-church.jpg?v=gothic2"
+          alt="Wedding Cathedral Entrance"
+          width="682"
+          height="1024"
+          class="church-bg-stage__img"
+          decoding="async"
+          fetchpriority="high"
+        />
+
+        <div class="church-doorway">
+          <div class="church-sanctuary"></div>
+
+          <div class="church-doors">
+            <div class="church-door church-door--left">
+              <svg class="church-door__carving" viewBox="0 0 100 320" preserveAspectRatio="none" fill="none">
+                <defs>
+                  <linearGradient id="teakL" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#8b471e" />
+                    <stop offset="55%" stop-color="#5e2a0e" />
+                    <stop offset="100%" stop-color="#3c1705" />
+                  </linearGradient>
+                </defs>
+                <path d="M0 100C0 40 44 4 100 0V320H0V100Z" fill="url(#teakL)" />
+                <path d="M8 104C8 50 48 16 94 12V312H8V104Z" stroke="#d8a855" stroke-opacity="0.45" stroke-width="1.5" />
+                <rect x="0" y="108" width="12" height="10" rx="1.5" fill="#d8a855" fill-opacity="0.72" />
+                <rect x="0" y="255" width="12" height="10" rx="1.5" fill="#d8a855" fill-opacity="0.72" />
+                <path d="M22 106C22 72 48 48 84 44V162H22V106Z" fill="#471d08" stroke="#c89548" stroke-width="1.6" />
+                <path d="M28 108C28 80 50 60 78 56V154H28V108Z" fill="#682f11" stroke="#e4bc72" stroke-opacity="0.48" stroke-width="1" />
+                <path d="M53 74V132M39 94H67" stroke="#e8c376" stroke-width="3.6" stroke-linecap="round" />
+                <circle cx="53" cy="94" r="7" stroke="#e8c376" stroke-width="1.2" opacity="0.75" />
+                <rect x="22" y="182" width="62" height="114" rx="3" fill="#471d08" stroke="#c89548" stroke-width="1.6" />
+                <rect x="28" y="190" width="50" height="98" rx="2" fill="#682f11" stroke="#e4bc72" stroke-opacity="0.4" stroke-width="1" />
+                <polygon points="53,212 68,239 53,266 38,239" stroke="#d8a855" stroke-opacity="0.65" stroke-width="1.2" fill="#4d2009" />
+                <circle cx="88" cy="172" r="5.5" stroke="#f0cc7e" stroke-width="1.8" fill="none" />
+              </svg>
+            </div>
+            <div class="church-door church-door--right">
+              <svg class="church-door__carving" viewBox="0 0 100 320" preserveAspectRatio="none" fill="none">
+                <defs>
+                  <linearGradient id="teakR" x1="1" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8b471e" />
+                    <stop offset="55%" stop-color="#5e2a0e" />
+                    <stop offset="100%" stop-color="#3c1705" />
+                  </linearGradient>
+                </defs>
+                <path d="M100 100C100 40 56 4 0 0V320H100V100Z" fill="url(#teakR)" />
+                <path d="M92 104C92 50 52 16 6 12V312H92V104Z" stroke="#d8a855" stroke-opacity="0.45" stroke-width="1.5" />
+                <rect x="88" y="108" width="12" height="10" rx="1.5" fill="#d8a855" fill-opacity="0.72" />
+                <rect x="88" y="255" width="12" height="10" rx="1.5" fill="#d8a855" fill-opacity="0.72" />
+                <path d="M78 106C78 72 52 48 16 44V162H78V106Z" fill="#471d08" stroke="#c89548" stroke-width="1.6" />
+                <path d="M72 108C72 80 50 60 22 56V154H72V108Z" fill="#682f11" stroke="#e4bc72" stroke-opacity="0.48" stroke-width="1" />
+                <path d="M47 74V132M33 94H61" stroke="#e8c376" stroke-width="3.6" stroke-linecap="round" />
+                <circle cx="47" cy="94" r="7" stroke="#e8c376" stroke-width="1.2" opacity="0.75" />
+                <rect x="16" y="182" width="62" height="114" rx="3" fill="#471d08" stroke="#c89548" stroke-width="1.6" />
+                <rect x="22" y="190" width="50" height="98" rx="2" fill="#682f11" stroke="#e4bc72" stroke-opacity="0.4" stroke-width="1" />
+                <polygon points="47,212 62,239 47,266 32,239" stroke="#d8a855" stroke-opacity="0.65" stroke-width="1.2" fill="#4d2009" />
+                <circle cx="12" cy="172" r="5.5" stroke="#f0cc7e" stroke-width="1.8" fill="none" />
+              </svg>
+            </div>
+
+            <!-- Wax Seal aligned across the center of the church's doors -->
+            <div class="church-seal">
+              <div class="church-seal__half church-seal__half--left">
+                <svg viewBox="0 0 84 84" fill="none">
+                  <defs>
+                    <radialGradient id="churchWaxL" cx="38%" cy="32%" r="68%">
+                      <stop offset="0%" stop-color="#d27b55" />
+                      <stop offset="55%" stop-color="#8f472b" />
+                      <stop offset="100%" stop-color="#582513" />
+                    </radialGradient>
+                  </defs>
+                  <path d="M42 4C51 4 59 8 66 13C73 19 79 27 79 38C79 48 75 58 68 66C61 74 52 79 42 79C31 79 21 74 14 66C8 58 5 49 5 39C5 28 10 19 17 13C24 7 33 4 42 4Z" fill="url(#churchWaxL)" />
+                  <circle cx="42" cy="42" r="27" stroke="rgba(255,228,185,0.52)" stroke-width="1.3" />
+                </svg>
+              </div>
+              <div class="church-seal__half church-seal__half--right">
+                <svg viewBox="0 0 84 84" fill="none">
+                  <defs>
+                    <radialGradient id="churchWaxR" cx="38%" cy="32%" r="68%">
+                      <stop offset="0%" stop-color="#d27b55" />
+                      <stop offset="55%" stop-color="#8f472b" />
+                      <stop offset="100%" stop-color="#582513" />
+                    </radialGradient>
+                  </defs>
+                  <path d="M42 4C51 4 59 8 66 13C73 19 79 27 79 38C79 48 75 58 68 66C61 74 52 79 42 79C31 79 21 74 14 66C8 58 5 49 5 39C5 28 10 19 17 13C24 7 33 4 42 4Z" fill="url(#churchWaxR)" />
+                  <circle cx="42" cy="42" r="27" stroke="rgba(255,228,185,0.52)" stroke-width="1.3" />
+                </svg>
+              </div>
+              <svg class="church-seal__crack" viewBox="0 0 84 84" fill="none">
+                <path d="M42 7L38 22L46 35L39 48L45 62L41 77" stroke="#ffe29a" stroke-width="2.4" stroke-linecap="round" />
+              </svg>
+              <span class="church-seal__text">K&amp;E</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 2: Black Semi-Transparent Screen in Front of the Church & Aligned Door -->
+      <div class="church-scrim-layer" aria-hidden="true"></div>
+
+      <canvas id="church-fx-canvas" class="church-fx-canvas" aria-hidden="true"></canvas>
+
+      <div class="church-portal__hud">
+        <div class="church-portal__intro">
+          <p class="church-portal__names">
+            <span data-bind="partnerOneName">Kevin</span> &amp; <span data-bind="partnerTwoName">Eldin</span>
+          </p>
+          <p class="church-portal__sub">Monday, 25 January 2027 &middot; 11:30 AM</p>
+        </div>
+
+        <div class="church-portal__controls">
+          <p class="church-portal__scroll-hint">
+            <span>Scroll to Open &amp; Enter</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </p>
+          <div class="church-portal__buttons">
+            <button type="button" id="auto-enter-btn" class="church-portal__enter-btn">
+              Enter Church
+            </button>
+            <a href="#invitation" class="church-portal__skip">
+              Skip to Invitation
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="church-portal__progress" aria-hidden="true">
+        <div class="church-portal__progress-fill"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       WEDDING INVITATION (Matched to https://febin-fransis.github.io/kevin-eldin/)
+       ===================================================================== -->
+  <div class="invitation-shell">
+    <!-- A · HERO BANNER -->
+    <header class="hero" id="invitation">
+      <img
+        id="heroBgImg"
+        src="./assets/images/hero-altar.jpg"
+        alt="Bride and groom before the church altar"
+        class="hero-bg-img"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-hero-tl" aria-hidden="true" />
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-hero-bl" aria-hidden="true" />
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-hero-tr" aria-hidden="true" />
+
+      <div class="hero-inner">
+        <div aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <div class="hero-kicker">
+            <span class="ornament-line" aria-hidden="true"></span>
+            <svg class="mini-sprig" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+              <path d="M2 12C5 6 10 3 16 2C14 8 9 11 2 12Z" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <span>Together with their families</span>
+            <svg class="mini-sprig mini-sprig--flip" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+              <path d="M2 12C5 6 10 3 16 2C14 8 9 11 2 12Z" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <span class="ornament-line ornament-line--right" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-names">
+            <span class="name-first" data-bind="partnerOneName">Kevin</span>
+            <span class="name-amp">&amp;</span>
+            <span class="name-second" data-bind="partnerTwoName">Eldin</span>
+          </h1>
+
+          <p class="hero-subtitle">are getting married</p>
+
+          <div class="gold-divider" aria-hidden="true">
+            <span class="gold-divider__line"></span>
+            <span>&#10022;</span>
+            <span class="gold-divider__line gold-divider__line--right"></span>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta__row">
+              <svg class="hero-meta__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="4" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M3 8H17M7 2V5M13 2V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+              <span id="heroDateLine">25 January 2027 · 11:30 AM</span>
+            </div>
+            <div class="hero-meta__row">
+              <svg class="hero-meta__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 18C10 18 15.5 12.6 15.5 8.5C15.5 5.46 13.04 3 10 3C6.96 3 4.5 5.46 4.5 8.5C4.5 12.6 10 18 10 18Z" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="10" cy="8.5" r="2" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+              <span id="heroVenueLine">St. Johns Puthenpally, Chingavanam</span>
+            </div>
+          </div>
+
+          <p class="hero-quote" id="heroQuote">
+            Two hearts, one beautiful journey. We invite you to celebrate the beginning of our forever.
+          </p>
+
+          <div class="hero-cta-wrap">
+            <svg class="cta-leaf" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+              <path d="M3 18C11 14 19 10 33 6" stroke="#D8C6A2" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M12 14C8 9 9 4 14 3C16 7 15 11 12 14Z" fill="#8E9F66" />
+              <path d="M22 10C19 5 21 1 26 1C27 5 25 8 22 10Z" fill="#E7DCC4" />
+              <path d="M17 14C21 16 24 19 23 23C19 21 17 18 17 14Z" fill="#687A45" />
+            </svg>
+            <a href="#our-day" class="btn-gold-pill">You Are Cordially Invited</a>
+            <svg class="cta-leaf cta-leaf--right" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+              <path d="M3 18C11 14 19 10 33 6" stroke="#D8C6A2" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M12 14C8 9 9 4 14 3C16 7 15 11 12 14Z" fill="#8E9F66" />
+              <path d="M22 10C19 5 21 1 26 1C27 5 25 8 22 10Z" fill="#E7DCC4" />
+              <path d="M17 14C21 16 24 19 23 23C19 21 17 18 17 14Z" fill="#687A45" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- B · STICKY PILL NAVIGATION -->
+    <nav class="pill-nav-section" id="pillNavSection" aria-label="Invitation sections">
+      <div class="pill-nav">
+        <a class="nav-pill active" href="#invitation" data-section="invitation">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 9.5L10 3.5L17 9.5V16.5H12.5V12H7.5V16.5H3V9.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          </svg>
+          <span>Invitation</span>
+        </a>
+        <a class="nav-pill" href="#our-day" data-section="our-day">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="8" cy="11" r="4.5" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="12.5" cy="11" r="4.5" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>Our Day</span>
+        </a>
+        <a class="nav-pill" href="#venue" data-section="venue">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 17.5C10 17.5 15.5 12.2 15.5 8.2C15.5 5.2 13 2.8 10 2.8C7 2.8 4.5 5.2 4.5 8.2C4.5 12.2 10 17.5 10 17.5Z" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="10" cy="8.2" r="2" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>Venue</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="content-container">
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="side-floral side-floral--left" aria-hidden="true" />
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="side-floral side-floral--right" aria-hidden="true" />
+
+      <!-- C · COUNTDOWN & OUR SPECIAL DAY -->
+      <section class="page-section two-col-grid" id="our-day" data-reveal>
+        <!-- Left: Counting Down to Forever -->
+        <div class="card card-countdown">
+          <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-card-bl" aria-hidden="true" />
+          <div class="card-inner-frame">
+            <div class="section-heading-row">
+              <span class="heading-rule" aria-hidden="true"></span>
+              <h2 class="countdown-kicker">Counting Down to Forever</h2>
+              <span class="heading-rule heading-rule--right" aria-hidden="true"></span>
+            </div>
+
+            <div id="countdown-display" class="countdown-boxes" role="timer" aria-live="off">
+              <div class="count-box">
+                <span class="count-value" id="cd-days">--</span>
+                <span class="count-label">Days</span>
+              </div>
+              <div class="count-box">
+                <span class="count-value" id="cd-hours">--</span>
+                <span class="count-label">Hours</span>
+              </div>
+              <div class="count-box">
+                <span class="count-value" id="cd-minutes">--</span>
+                <span class="count-label">Minutes</span>
+              </div>
+              <div class="count-box">
+                <span class="count-value" id="cd-seconds">--</span>
+                <span class="count-label">Seconds</span>
+              </div>
+            </div>
+
+            <div id="countdown-complete" class="countdown-complete" hidden>
+              <p class="script-heading" id="countdown-complete-title">Today we celebrate!</p>
+              <p id="countdown-complete-sub">25 January 2027 · St. Johns Puthenpally, Chingavanam</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Our Special Day -->
+        <div class="card card-special-day">
+          <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-card-tr" aria-hidden="true" />
+          <div class="special-day-layout">
+            <div class="special-day-copy">
+              <h2 class="script-heading">Our Special Day</h2>
+
+              <dl class="detail-list">
+                <div class="detail-list__item">
+                  <dt class="detail-list__label">Date</dt>
+                  <dd class="detail-list__val" id="specialDate">Monday, 25 January 2027</dd>
+                </div>
+                <div class="detail-list__item">
+                  <dt class="detail-list__label">Ceremony &amp; Reception</dt>
+                  <dd class="detail-list__val" id="specialTime">11:30 AM (IST) · Reception thereafter at church parish hall</dd>
+                </div>
+                <div class="detail-list__item">
+                  <dt class="detail-list__label">Venue</dt>
+                  <dd class="detail-list__val" id="specialVenue">St. Johns Puthenpally, Chingavanam</dd>
+                </div>
+              </dl>
+
+              <div class="special-day-actions">
+                <a href="#venue" class="btn-olive-pill">Venue Details</a>
+                <button type="button" id="download-ics-btn" class="btn-outline-pill">Add to Calendar</button>
+              </div>
+            </div>
+
+            <figure class="polaroid polaroid-right">
+              <img
+                src="./assets/images/st-johns-church.jpg?v=gothic2"
+                alt="Ceremony Cathedral"
+                width="682"
+                height="1024"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAMILY BLESSING & INVITATION WORDING -->
+      <section class="page-section" aria-label="Family Invitation Blessing" data-reveal>
+        <div class="card card-family-blessing">
+          <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-card-bl" aria-hidden="true" />
+          <p class="family-blessing__scripture" id="familyScripture">
+            “The Lord has made everything beautiful in his time” (Eccl:3:11)
+          </p>
+          <p class="family-blessing__hosts" id="familyHosts">Mr. Saji Kurian &amp; Mrs. Bincy Saji</p>
+          <p class="family-blessing__house" id="familyHouse">Mundakapadam House, Kalathipady, Kottayam</p>
+          <p class="family-blessing__text" id="familyInvitationText">
+            Cordially request the honour of your presence on the auspicious occasion of the marriage of their son
+            <strong>Kevin</strong> &amp; <strong>Eldin</strong> (D/o. Mr. Alex Joseph &amp; Mrs. Bizily Alex,
+            Valliyil House, Eraviperoor, Pathanamthitta).
+          </p>
+          <p class="family-blessing__compliments" id="familyCompliments">Best compliments from Chelsa</p>
+        </div>
+      </section>
+
+      <!-- D · CEREMONY VENUE -->
+      <section class="page-section" id="venue" data-reveal>
+        <div class="card card-venue">
+          <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-card-bl" aria-hidden="true" />
+
+          <div class="venue-layout">
+            <div class="venue-info">
+              <div class="section-heading-row">
+                <span class="heading-rule" aria-hidden="true"></span>
+                <h2 class="script-heading">Ceremony Venue</h2>
+                <span class="heading-rule heading-rule--right" aria-hidden="true"></span>
+              </div>
+
+              <p class="venue-name" id="venueName">St. Johns Puthenpally, Chingavanam</p>
+              <p class="venue-address" id="venueAddress">
+                MC Road (SH 1), Chingavanam P.O., Kottayam, Kerala 686532
+              </p>
+              <p class="venue-note" id="venueNote">
+                Join us as we exchange our vows in prayer and joy on Monday, 25 January 2027 at 11:30 AM, followed thereafter by the reception at the church parish hall.
+              </p>
+
+              <div class="venue-actions">
+                <a
+                  id="venueMapsLink"
+                  class="btn-olive-pill"
+                  href="https://www.google.com/maps/search/?api=1&query=9.5175,76.5246"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Get Directions
+                </a>
+                <button type="button" class="btn-outline-pill" data-open-modal="contactModal">
+                  Travel &amp; Contact Info
+                </button>
+              </div>
+            </div>
+
+            <div class="venue-map-card">
+              <img
+                src="./assets/images/st-johns-church.jpg?v=gothic2"
+                alt=""
+                class="venue-map-card__bg"
+                aria-hidden="true"
+              />
+              <iframe
+                title="Interactive Google Map of St. Johns Puthenpally, Chingavanam"
+                class="venue-map-card__iframe"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=9.5175,76.5246+(St.+Johns+Puthenpally,+Chingavanam)&hl=en&z=16&output=embed"
+              ></iframe>
+              <div class="venue-map-card__fallback">
+                <span>St. Johns Puthenpally · 9.5175° N, 76.5246° E</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=9.5175,76.5246"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open Maps &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- G · CLOSING SIGNATURE & ORNATE LACE FOOTER -->
+    <footer class="closing-section">
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-footer-tl" aria-hidden="true" />
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-footer-tr" aria-hidden="true" />
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-footer-bl" aria-hidden="true" />
+      <img src="./assets/images/floral-corner.png?v=olive2" alt="" class="floral-corner floral-footer-br" aria-hidden="true" />
+
+      <div class="closing-inner">
+        <div class="closing-signature">
+          <p class="closing-with-love">With love,</p>
+          <p class="closing-names">Kevin &amp; Eldin</p>
+          <svg class="heart-flourish" viewBox="0 0 195 24" fill="none" aria-hidden="true">
+            <path d="M8 12H78M117 12H187" stroke="#CCB992" stroke-width="1" />
+            <path d="M97.5 18.5C97.5 18.5 91 14 91 9.5C91 7.2 92.8 5.5 95 5.5C96.3 5.5 97.1 6.2 97.5 7C97.9 6.2 98.7 5.5 100 5.5C102.2 5.5 104 7.2 104 9.5C104 14 97.5 18.5 97.5 18.5Z" stroke="#E7DCC4" stroke-width="1.2" />
+          </svg>
+          <p class="closing-compliments">Best compliments from Chelsa</p>
+        </div>
+
+        <div class="closing-message">
+          <p class="closing-date-badge">25 &middot; 01 &middot; 2027 &bull; CHINGAVANAM</p>
+          <p class="closing-wait">We can't wait to celebrate with you!</p>
+          <div class="closing-heart-divider" aria-hidden="true">
+            <span class="closing-heart-divider__line"></span>
+            <span>&#10022; &hearts; &#10022;</span>
+            <span class="closing-heart-divider__line"></span>
+          </div>
+          <button type="button" class="btn-outline-pill" data-replay-portal>
+            Replay Church Entrance
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bar">A CELEBRATION OF LOVE &bull; 2027</div>
+    </footer>
+  </div>
+
+  <!-- MODALS -->
+  <div id="contactModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="contactTitle" hidden>
+    <div class="modal-card">
+      <h2 id="contactTitle" class="script-heading">Contact Us</h2>
+      <p class="modal-body-copy">
+        For travel assistance, ceremony timing updates, or any questions regarding our celebration at St. Johns Puthenpally, Chingavanam (11:30 AM ceremony followed by reception at the church parish hall), please feel free to reach out to the families of Kevin &amp; Eldin.
+      </p>
+      <div class="modal-actions">
+        <a
+          class="btn-olive-pill"
+          href="https://www.google.com/maps/search/?api=1&query=9.5175,76.5246"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open Venue Map
+        </a>
+        <button type="button" class="btn-outline-pill" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+    Invitation link copied to clipboard!
+  </div>
+
+  <script src="./js/content.js?v=olive11" defer></script>
+  <script src="./js/church-portal.js?v=olive11" defer></script>
+  <script src="./js/main.js?v=olive11" defer></script>
+</body>
+</html>
